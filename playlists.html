@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Playlists</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <h2>Your Playlists</h2>
+      <div class="small-muted" id="playlistUser"></div>
+
+      <div class="form-group">
+        <label>New Playlist Name</label>
+        <input type="text" id="newPlaylistName">
+      </div>
+
+      <button id="createPlaylistBtn">Create Playlist</button>
+      <button id="backBtn" style="margin-top:10px;">Back to Search</button>
+
+      <hr>
+
+      <div id="playlistsList"></div>
+    </div>
+  </div>
+
+  <!-- Modal -->
+  <div id="videoModal" style="
+    display:none;
+    position:fixed;
+    top:0;left:0;
+    width:100%;height:100%;
+    background:rgba(0,0,0,0.7);
+    justify-content:center;
+    align-items:center;
+    z-index:999;
+  ">
+    <div style="background:#000;padding:15px;border-radius:10px;max-width:800px;width:90%;">
+      <button onclick="closeModal()" style="float:right;background:#ff5c5c;color:white;padding:5px 10px;border-radius:6px;">Close</button>
+      <iframe id="videoFrame" width="100%" height="450" frameborder="0" allowfullscreen></iframe>
+    </div>
+  </div>
+
+  <script src="js/playlists.js"></script>
+</body>
+</html>
